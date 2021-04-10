@@ -7,8 +7,8 @@ I started a custom guitar pick business called [PurplePlectrums.com](https://www
 Here is a screen shot of a batch of [Plectrums](https://github.com/franknaw/G-Code-Examples/blob/main/plectrums.png).
 
 Here is an example of circles and radiuses.
-[G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
-Image
+* [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
+* [Image](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
 
  
 
