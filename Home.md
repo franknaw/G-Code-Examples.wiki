@@ -10,7 +10,7 @@ Here is an example of diameters and radiuses.
 * [G-Code Example1](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
 * [Image1](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
 * [G-Code Example2](https://github.com/franknaw/G-Code-Examples/blob/main/box-bolt-holes-sm.ngc)
-* [Image2](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
+* [Image2](https://github.com/franknaw/G-Code-Examples/blob/main/box-bolt-holes-sm.png)
 
 Here is an example that shows variables and functions.
 * [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/jig1)
