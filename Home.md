@@ -6,9 +6,11 @@ I started a custom guitar pick business called [PurplePlectrums.com](https://www
 
 Here is a screen shot of a batch of [Plectrums](https://github.com/franknaw/G-Code-Examples/blob/main/plectrums.png).
 
-Here is an example of circles and radiuses.
-* [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
-* [Image](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
+Here is an example of diameters and radiuses.
+* [G-Code Example1](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
+* [Image1](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
+* [G-Code Example2](https://github.com/franknaw/G-Code-Examples/blob/main/box-bolt-holes-sm.ngc)
+* [Image2](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
 
 Here is an example that shows variables and functions.
 * [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/jig1)
