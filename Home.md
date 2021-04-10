@@ -6,6 +6,12 @@ I started a custom guitar pick business called [PurplePlectrums.com](https://www
 
 Here is a screen shot of a batch of [Plectrums](https://github.com/franknaw/G-Code-Examples/blob/main/plectrums.png).
 
+Here is an example of circles and radiuses.
+G-Code
+Image
+
+ 
+
 
 
   
