@@ -10,7 +10,8 @@ Here is an example of circles and radiuses.
 * [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.ngc)
 * [Image](https://github.com/franknaw/G-Code-Examples/blob/main/cab-lock.png)
 
- 
+Here is an example that shows variables and functions.
+* [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/jig1)
 
 
 
