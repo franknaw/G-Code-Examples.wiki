@@ -14,7 +14,8 @@ Example of diameters and radiuses.
 
 Example that shows a concave cutout using X,Z plane
 * [Concave Example](https://github.com/franknaw/G-Code-Examples/blob/main/concave.ngc)
-* 
+* [Concave Image](https://github.com/franknaw/G-Code-Examples/blob/main/concave.png)
+* [Concave Image](https://github.com/franknaw/G-Code-Examples/blob/main/concave-side-veiw.png)
 
 Example that shows variables and functions.
 * [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/jig1)
