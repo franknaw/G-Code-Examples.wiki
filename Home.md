@@ -17,6 +17,10 @@ Example that shows a concave cutout using X,Z plane
 * [Concave Image](https://github.com/franknaw/G-Code-Examples/blob/main/concave.png)
 * [Concave Image](https://github.com/franknaw/G-Code-Examples/blob/main/concave-side-veiw.png)
 
+Example that levels surface material
+* [Level Example](https://github.com/franknaw/G-Code-Examples/blob/main/leveler.ngc)
+* [Level Image](https://github.com/franknaw/G-Code-Examples/blob/main/leveler.png)
+
 Example that shows variables and functions.
 * [G-Code](https://github.com/franknaw/G-Code-Examples/blob/main/jig1)
 
